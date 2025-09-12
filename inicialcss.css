@@ -1,0 +1,66 @@
+
+/* partes principais da página v */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+        header {
+            font-family: 'Times New Roman', Times, serif;
+            background-color: white;
+            padding: 20px;
+            text-align: center;
+            color: #b45170;
+        }
+        
+        main {
+            background-color: #f0f0f0;
+            flex: 1;
+            padding: 20px;
+            text-align: center;
+
+        }
+        footer {
+            background-color: #d1a9b1;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            position: absolute;
+            bottom: 0;
+            width: 100%;
+        }
+
+/* design do botão de enviar v */
+        button{
+            background-color: white;
+            font-family: 'Times New Roman', Times, serif;
+            border-color: #f0f0f0;
+            color: #b45170;
+            border-radius: 2cap;
+        }
+
+/* design do link próx página v */
+        a {
+            color: white;
+            background-color: #d1a9b1;
+            font-size: large;
+            padding: 15px;
+            text-decoration: none;
+            font-family: Verdana, Geneva, Tahoma, sans-serif
+            ;}
+
+/* cores do texto v */
+        .textorosa{color: #b45170;}
+        .textocinza{color: #d1a9b1; font-size: small;}
+
+
+
+
+        @media screen and (max-width:1080px) {
+
+            h1 {font-size: 20px;}
+            p {font-size: 12px;}
+                }

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="segundapag.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <link rel="shortcut icon" href="icon pagina.ico" type="image/x-icon">
+    <title>Little Styles Shop - Página 2 - Formulário</title>
+</head>
+<body>
+    <header>
+        <h1>⁠。* ✿ Coleta de dados ✿ * ⁠。</h1>
+        <p class="first">Antes de prosseguir para a nossa página de compras, por gentileza realize o cadastro no nosso site.</p>
+    </header>
+    
+    <nav>
+        <br>
+        <a href="inicial.html" class="nav" rel="next">Home | </a>
+        <a href="segundapag.html" class="nav" rel="next">Formulário | </a>
+        <a href="terceirapag.html" class="nav" rel="next">Orientações | </a>
+        <a href="quartapag.html" class="nav" rel="next">Catálogo</a><br>
+        <br>
+    </nav>
+
+    <main class="conteudo">
+        <div class="linha">
+        <div class="coluna-1">
+            <h2>Formulário de cadastro:</h2>
+            <form id="formulario" method="post">
+                <div class="nomes">
+                    <label for="fname">Nome:</label><br>
+                    <input type="text" id="fname" name="fname" required><br>
+                    <label for="sname">Sobrenome:</label><br>
+                    <input type="text" id="sname" name="sname required"><br>
+                </div>
+                <br>
+                <div class="tel">
+                    <label for="tel">Telefone pessoal:</label><br>
+                    <input type="tel" id="tel" name="tel" required><br>
+                </div>
+                <br>
+                <div class="email">
+                    <label for="email">E-mail pessoal:</label><br>
+                    <input type="email" id="email" name="email" maxlength="50" autocomplete="on" required><br>
+                </div>
+                <br>
+                <div class="senha">
+                    <label for="senha">Senha:</label><br>
+                    <input type="password" id="senha" name="senha" required><br>
+                </div>
+                <br>
+                <div class="data">
+                    <label for="data">Data de nascimento:</label><br>
+                    <input type="date" id="data" name="data" min="1817-01-01" max="2025-01-01" required><br>
+                </div>
+                <br>
+                <div class="onde">
+                    <label for="onde">Como conheceu a nossa loja?</label><br>
+                    <input type="checkbox" id="redes" name="redes" value="redes">
+                    <label for="redes">Redes sociais.</label><br>
+                    <input type="checkbox" id="terceiros" name="terceiros" value="terceiros">
+                    <label for="terceiros">Recomendação de terceiros.</label><br>
+                    <input type="checkbox" id="prop" name="prop" value="prop">
+                    <label for="prop">Propagandas na web.</label><br>
+                    <input type="checkbox" id="outros" name="outros" value="outros">
+                    <label for="outros">Outros meios.</label><br>
+                </div>
+                <br>
+                <div class="enviar">
+                    <input type="submit" value="Enviar" id="enviar">
+                </div>
+            </form>
+        </div>
+
+        <div class="coluna-2">
+            <h3>Assista um clipe enquanto preenche o formulário:</h3>
+            <br>
+            <video class="video" width="300" controls poster="poster do video.png" src="video sylvanian.mp4"></video>
+            <p id="aparecer" class="menor" style="display:none;">Let’s Dance Together In Happiness! | Sylvanian Families </p>
+        </div>
+
+        <div class="coluna-3">
+            <h2>Já realizou cadastro?</h2>
+            <a href="terceirapag.html" class="cormouse" rel="next">⁠✧⁠.* Clique aqui *⁠.⁠✧</a><br>
+            <img src="laço fino.png" width="230" alt="laço">
+        </div>
+
+        </div>
+    </main>
+    <footer>⁠。* ✿ Little Styles Shop ✿ * ⁠。</footer>
+
+
+    
+    <script>
+        $(document).ready(function(){ 
+            $(".cormouse").mouseenter(function(){ //evento mouseenter
+                $(this).css("color", "#b45170");
+            });
+        
+            $(".cormouse").mouseleave(function(){ //evento mouseleave
+                $(this).css("color", "#d1a9b1");
+            });
+
+            $("#aparecer").fadeIn(2000); //evento fadein
+
+        });
+
+        document.getElementById("formulario").addEventListener("submit", function(event) {
+        alert("Formulário enviado!"); //evento submit + alert
+        });
+
+    </script>
+</body>
+</html>

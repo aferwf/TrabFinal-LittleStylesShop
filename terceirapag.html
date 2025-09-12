@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="terceirapag.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <link rel="shortcut icon" href="icon pagina.ico" type="image/x-icon">
+    <title>Little Styles Shop - Página 3 - Orientações</title>
+</head>
+<body>
+    <header>
+        <h1>⁠。* ✿ Orientações ✿ * ⁠。</h1>
+        <p>Verifique o tamanho do seu Sylvanian e realize a leitura de nossos termos antes de acessar os produtos disponíveis.</p>
+    </header>
+
+    <nav>
+        <br>
+        <a href="inicial.html" class="nav" rel="next">Home | </a>
+        <a href="segundapag.html" class="nav" rel="next">Formulário | </a>
+        <a href="terceirapag.html" class="nav" rel="next">Orientações | </a>
+        <a href="quartapag.html" class="nav" rel="next">Catálogo</a><br>
+        <br>
+    </nav>
+
+    <main>
+    <div class="linha">
+        <div class="coluna-1">
+        <h2>Verifique a tabela:</h2>
+        <table border="2">
+        <tr>
+            <td>Adulto: </td>
+            <td><img src="Tamanho adulto syl.png" alt="adulto" width="50"</td>
+            <td>G</td>
+        </tr>
+        <tr>
+            <td>Criança: </td>
+            <td><img src="Tamanho criança syl.png" alt="crianca" width="50"</td>
+            <td>M</td>
+        </tr>
+        <tr>
+            <td>Bebê: </td>
+            <td><img src="Tamanho bebe syl.png" alt="bebe" width="50"</td>
+            <td>P</td>
+        </tr>
+        <tr>
+            <td>Recém nascido: </td>
+            <td><img src="Tamanho recem nascido syl.png" alt="recem nascido" width="50"</td>
+            <td>PP</td>
+        </tr>
+        </table>
+        </div>
+
+        <div class="coluna-2">
+            <h2>Informações:</h2>
+            <p class="pp">Antes de dar seguimento a sua compra, fique atento as orientações:</p>
+            <div class="lista">
+            <ul>
+                <li>Tempo de Processamento: Os pedidos são processados em até 3 dias úteis após a confirmação do pagamento.</li>
+                <li>Prazo para Devolução: O cliente pode devolver produtos no prazo de 30 dias após a entrega.</li>
+                <li>Formas de Pagamento Aceitas: Aceitamos pagamentos por cartão de crédito, débito, pix e boleto bancário.</li>
+                <li>Tempo de Entrega: O tempo de entrega varia conforme a localização. O prazo estimado é de 15 dias utéis.</li>
+            </ul>
+            <br>
+            <hr>
+            <h4 class="num">Ainda com dúvidas?</h4>
+            <p class="num2">Contate nossa central de atendimento ao cliente:</p>
+            <p class="rosa">0800 280 30 30</p>
+            </div>
+        </div>
+
+        <div class="coluna-3">
+            <h2 class="pcatalogo">Catálogo de produtos:</h2>
+            <a href="quartapag.html" class="cormouse" rel="next">⁠✧⁠.* Clique aqui *⁠.⁠✧</a><br>
+            <img src="laço fino.png" width="230" alt="laço">
+        </div>
+
+    </div>
+    </main>
+    <footer>⁠。* ✿ Little Styles Shop ✿ * ⁠。</footer>
+
+
+    
+    <script>
+        $(document).ready(function(){ 
+            $(".cormouse").mouseenter(function(){ //evento mouseenter
+                $(this).css("color", "#b45170");
+            });
+        
+            $(".cormouse").mouseleave(function(){ //evento mouseleave
+                $(this).css("color", "#d1a9b1");
+            });
+        });
+    </script>
+</body>
+</html>

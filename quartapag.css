@@ -1,0 +1,154 @@
+
+/* partes principais da página v */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+        header {
+            font-family: 'Times New Roman', Times, serif;
+            background-color: white;
+            padding: 20px;
+            text-align: center;
+            color: #b45170;
+        }
+        
+        main {
+            background-color: #f0f0f0;
+            flex: 1;
+            padding: 20px;
+            text-align: left;
+            padding-bottom: 60px;
+        }
+
+        footer {
+            background-color: #d1a9b1;
+            color: white;
+            text-align: center;
+            padding: 10px 0;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+
+/* estilização bloco inicial V */
+        article {
+            background-color: white;
+            padding: 20px;
+            height: 10cap;
+        }
+
+        .audio {
+            color: #d1a9b1;
+            display: flex;
+            align-items: center;
+            background-color: #f0f0f0;
+            border: 2px #d1a9b1;
+            padding: 10px;
+            border-radius: 30px;
+            width: 270px;
+            height: 20px;
+        }
+
+        .line{
+            display: flex;
+            flex-flow: row wrap;
+            }
+    
+        .column-1 {
+            width: 43%;
+            }
+    
+        .column-2 {
+            width: 42%;
+            }
+    
+        .column-3 {
+            width: 15%;
+            text-align: center;
+            }
+
+/* configurações da nav v */
+        nav {
+            text-align: center;
+            font-family: 'Times New Roman', Times, serif;
+            color: #f0f0f0;
+            background-color: #d1a9b1;
+            word-spacing: 20px;
+        }
+
+        .nav {
+            text-align: center;
+            font-family: 'Times New Roman', Times, serif;
+            color: #f0f0f0;
+            background-color: #d1a9b1;
+            text-decoration: none;
+            word-spacing: 20px;
+        }
+
+        .carrinho {
+            float: right;
+            margin-right: 30px;
+        }
+
+/* coloração dos títulos v */
+        h3, h4 {color: #b45170;}
+
+/* design do botão carrinho v */
+        button{
+            background-color: white;
+            font-family: 'Times New Roman', Times, serif;
+            border-color: #f0f0f0;
+            color: #b45170;
+            border-radius: 2cap;
+        }
+
+/* estilização do radio - lista de seleção v */
+        label {
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            font-size: x-small;
+        }
+
+    /* alinhamento de colunas v */
+    .linha{
+        display: flex;
+        flex-flow: row wrap;
+        }
+
+    .coluna-1 {
+        width: 33%;
+        }
+
+    .coluna-2 {
+        width: 33%;
+        }
+
+    .coluna-3 {
+        width: 33%;
+        }
+
+
+
+        @media screen and (max-width:1080px) {
+
+            h2 {font-size: small;}
+            h1 {font-size: 20px;}
+            h2, h3, h4 {font-size: 12px;}
+            label {font-size: 12px;}
+            .cormouse {width: 10px; font-size: 8px; padding: 3px;}
+            img {width: 100px;}
+            p {font-size: 12px;}
+            .nav {font-size: 12px;}
+            .rosa {font-size: 15px;}
+            .num2 {font-size: 12px;}
+            .carrinho {width: 15px;}
+            .audio {width: 200px; height: 10px; padding: 4px;}
+            .laco {display: none;}
+            #recado {width: 250px;}
+            button {font-size: 11px;}
+            label {font-size: 10px;}
+
+                }

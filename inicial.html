@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="inicialcss.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <link rel="shortcut icon" href="icon pagina.ico" type="image/x-icon">
+    <title>Little Styles Shop - Página inicial</title>
+</head>
+<body>
+    <header>
+        <h1>⁠。* ✿ Little Styles Shop ✿ * ⁠。</h1>
+        <p class="textocinza">By Fernanda Walther Fernandes</p>
+    </header>
+
+    <main class="center">
+        <div>
+        <h2>Bem-vindo a Little Styles Shop!</h2>
+        <p>
+            Somos a loja de moda perfeita para seus pequeninos. <br></p>
+        <p class="textorosa"> - Moda exclusiva para Sylvanians Families.</p>
+        </div>
+        <div>
+            <img src="coelhos pagina inicial.png" alt="" width="200">
+        </div>
+        <div>
+            <a href="segundapag.html" class="cormouse" target="_blank" rel="next">⁠✧⁠.* Clique aqui para começar *⁠.⁠✧</a>
+        </div>
+    </main>
+
+
+    <footer>
+        <p>Adicione seu e-mail para ser notificado com nossas promoções:</p>
+        
+        <form action="email">
+            <input type="email" id="email" name="email" maxlength="50" autocomplete="on">
+            <button id="botao" type="button">Enviar</button>
+
+        </form>
+    </footer>
+
+
+    
+    <script>
+        $(document).ready(function(){ 
+            $(".cormouse").mouseenter(function(){ //evento mouseenter
+                $(this).css("color", "#b45170");
+            });
+        
+            $(".cormouse").mouseleave(function(){ //evento mouseleave
+                $(this).css("color", "white");
+            });
+        });
+
+        document.getElementById("botao").addEventListener("click", function() {
+            alert("E-mail enviado com sucesso!");}); //evento click + alert
+    </script>
+</body>
+</html>

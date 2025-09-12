@@ -1,0 +1,150 @@
+
+/* partes principais da página v */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+        header {
+            font-family: 'Times New Roman', Times, serif;
+            background-color: white;
+            padding: 20px;
+            text-align: center;
+            color: #b45170;
+        }
+        
+        main {
+            background-color: #f0f0f0;
+            flex: 1;
+            padding: 20px;
+            text-align: left;
+            padding-bottom: 60px;
+        }
+
+        footer {
+            background-color: #d1a9b1;
+            color: white;
+            text-align: center;
+            padding: 10px 0;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+
+/* configurações da nav v */
+        nav {
+            text-align: center;
+            font-family: 'Times New Roman', Times, serif;
+            color: #f0f0f0;
+            background-color: #d1a9b1;
+            word-spacing: 20px;
+        }
+
+        .nav {
+            text-align: center;
+            font-family: 'Times New Roman', Times, serif;
+            color: #f0f0f0;
+            background-color: #d1a9b1;
+            text-decoration: none;
+            word-spacing: 20px;
+        }
+
+/* coloração dos títulos v */
+        h2, h4 {color: #b45170;}
+
+/* design do 0800 v */
+        .rosa {
+            color: #b45170;
+            text-align: center;
+            font-size: large;
+        }
+
+        .num {
+            text-align: center;
+            color: #b45170;
+        }
+
+        .num2 {
+            text-align: center;
+        }
+
+/* estilização da tabela v */
+        table {
+            background-color: #f0f0f0;
+            border-color: #b45170;
+            border-radius: 2cap;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            font-size: small;
+            ;
+        }
+
+        td, tr {
+            border: none;
+            padding: 10px;
+        }
+
+/* estilização da lista v */
+        ul {list-style-type: circle;}
+
+/* design do link próx página v */
+        .cormouse {
+            color: #d1a9b1;
+            background-color: white;
+            padding: 15px;
+            text-decoration: none;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+        }
+
+/* alinhamento de colunas v */
+        .linha{
+                display: flex;
+                flex-flow: row wrap;
+                }
+
+        .coluna-1 {
+                width: 30%;
+                }
+
+        .coluna-2 {
+                width: 40%;
+                background-color: white;
+                text-align: center;
+                padding: 20px;
+                }
+        .lista {
+            text-align: left;
+        }
+
+        .coluna-3 {
+                width: 26%;
+                text-align: center;
+                }
+        
+
+
+
+
+                @media screen and (max-width:1080px) {
+
+                    h2 {font-size: small;}
+                    h1 {font-size: 20px;}
+                    h2, h3, h4 {font-size: 12px;}
+                    label {font-size: 12px;}
+                    .cormouse {width: 10px; font-size: 8px; padding: 3px;}
+                    img {width: 100px;}
+                    p {font-size: 15px;}
+                    .nav {font-size: 12px;}
+                    ul {width: 140px; padding: 8px;}
+                    li {font-size: 10px;}
+                    .rosa {font-size: 15px;}
+                    .num2 {font-size: 12px;}
+                    td, tr {font-size: 8px; padding: 2px;}
+                    img {display: none;}
+                    table {border: none;}
+                    .pp {font-size: 12px;}
+
+                    .coluna-3 {width: 50px; padding: 8px;}
+                        }
